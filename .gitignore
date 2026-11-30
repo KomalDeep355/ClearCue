@@ -1,0 +1,37 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.venv-ml/
+eval/results/
+eval/audio/*.wav
+eval/audio/*.webm
+.pytest_cache/
+data/privacyqa-source/
+data/opp115/
+hybrid-web/node_modules/
+hybrid-web/dist/
+hybrid-web/public/models/privacyqa-reranker.json
+hybrid-web/.env.local
+hybrid-web/.firebase/
+
+# Python environments
+.venv/
+venv/
+env/
+.venv-ml/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build and cache files
+node_modules/
+dist/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Firebase local files
+.firebase/

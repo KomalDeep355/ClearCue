@@ -1,0 +1,39 @@
+Acme Notes Privacy Policy
+
+This is a synthetic policy written for testing. It is not a real company's policy.
+
+Information we collect
+
+We collect information that you provide when you create an account, such as your name, email address and phone number. We also collect the notes, files and photos you upload to the service. When you use the app, we automatically collect your device type, IP address and usage activity.
+
+How we use your information
+
+We use your information to operate and improve the service, to send you account messages and to detect abuse. We may also use your usage activity to show you personalised recommendations inside the app.
+
+Sharing
+
+We share your information with service providers who host our servers and process payments on our behalf. We may share limited usage data with advertising partners so that they can show you relevant ads on other websites. We do not sell your notes or uploaded files.
+
+Cookies
+
+We use cookies and similar technologies to keep you signed in and to measure how the service is used. Analytics cookies are optional and you can switch them off in Settings. Advertising cookies are set by our advertising partners and are described in their own policies.
+
+Retention
+
+We keep your account information for as long as your account is active. After you close your account we retain your information for 24 months, after which we delete or anonymise it. Backups may be kept for up to 90 additional days.
+
+Your choices
+
+You can ask us to delete your account at any time from Settings. You can also contact us to request a copy of your data or to correct it. We will respond to requests within 30 days.
+
+Children
+
+Acme Notes is not intended for children under 13 and we do not knowingly collect their information.
+
+International transfers
+
+Our servers are located in the European Union and we may transfer your information to other countries where our service providers operate.
+
+Contact
+
+If you have questions about this policy, contact us at privacy@acme-notes.example.

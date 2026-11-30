@@ -1,0 +1,24 @@
+{
+  "topics": [
+    {"id": "collection", "label": "What data is collected", "question": "Which personal data does the service collect?",
+     "patterns": ["\\bwe collect\\b", "information (you|that you) (provide|give|submit)", "data we (collect|receive)"]},
+    {"id": "sharing", "label": "Sharing with third parties", "question": "Is my data shared with other companies?",
+     "patterns": ["\\bshare\\b.*\\b(partners|third part|affiliates|providers)", "\\bthird[- ]part(y|ies)\\b", "service providers"]},
+    {"id": "advertising", "label": "Advertising use", "question": "Is my data used for advertising?",
+     "patterns": ["advertis", "marketing partners", "targeted ads?"]},
+    {"id": "ai_training", "label": "AI / model training", "question": "Can my content be used to train AI models?",
+     "patterns": ["train(ing)? (our |a |the )?(ai|machine|model)", "machine learning", "artificial intelligence"]},
+    {"id": "retention", "label": "How long data is kept", "question": "How long is my data kept?",
+     "patterns": ["retain", "retention", "(months|years|days) after"]},
+    {"id": "deletion", "label": "Deleting my data", "question": "Can I delete my data or account?",
+     "patterns": ["delet(e|ion)", "erase", "erasure", "close your account"]},
+    {"id": "cookies", "label": "Cookies and trackers", "question": "Which cookies or trackers are used?",
+     "patterns": ["cookie", "pixel", "tracking technolog", "local storage"]},
+    {"id": "children", "label": "Children's data", "question": "What about users under 18?",
+     "patterns": ["children", "under (the age of )?(13|16|18)", "minors"]},
+    {"id": "transfer", "label": "Data sent to other countries", "question": "Is my data transferred abroad?",
+     "patterns": ["transfer(red)? .*(countr|abroad|outside)", "international transfer", "outside (of )?(your|the) (country|region)"]},
+    {"id": "contact", "label": "Who to contact", "question": "Who do I contact about my data?",
+     "patterns": ["contact us", "data protection officer", "grievance", "@[a-z0-9.-]+\\.[a-z]{2,}"]}
+  ]
+}

@@ -1,0 +1,1 @@
+{"id": "synthetic-01", "policy_file": "public/policies/acme-notes-sample.txt", "question": "Does the policy share usage data with advertisers?", "gold_clause_ids": ["c8"]}
