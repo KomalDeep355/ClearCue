@@ -242,19 +242,19 @@ Each of the six categories is determined by pattern and keyword rules over claus
 This is a rule-based classifier. See [Honest limitations](#honest-limitations).
 
 ## Retrieval and model evaluation
-
+ 
 - **Baseline:** BM25 over clause-level segments.
 - **Learned relevance model:** a scikit-learn model trained on **PrivacyQA** question-evidence data to rerank BM25 candidates.
-- **Deployment status:** `FILL IN: active in the deployed build / BM25 fallback only in the deployed build, reranker is experimental`.
-
-| Method | Recall@5 | MRR | Split / size |
-|---|---|---|---|
-| BM25 only | `__` | `__` | `__` |
-| BM25 + learned reranker | `__` | `__` | `__` |
-
-How to reproduce: `FILL IN the commands, e.g. cd training && python train.py && python evaluate.py`.
-
-> Publish only numbers you actually measured. If you did not run an evaluation, delete the table and say so.
+**Deployment status:** BM25 fallback in the deployed build; the learned reranker is an experimental offline component.
+ 
+| Method | Recall@6 | nDCG@6 |
+|---|---|---|
+| BM25 only | 0.1267 | 0.2569 |
+| BM25 + learned reranker | 0.1356 | 0.2760 |
+ 
+**Dataset:** PrivacyQA.
+ 
+**Evaluation note:** Results are from the original PrivacyQA training/test annotations. Exact split sizes and MRR were not recorded in the available experiment outputs. The reranker shows modest improvements in both recorded metrics. Results are experimental and should not be interpreted as production performance guarantees.
 
 ## Privacy and security model
 
@@ -307,7 +307,7 @@ On browsers without on-device AI, ClearCue offers the consent-gated cloud path o
 
 ### Manual test script (about 5 minutes)
 
-Use the live app: **https://YOUR_PROJECT_ID.web.app** in desktop Chrome 139+. No credentials required.
+Use the live app: **https://clearcue-6ac00.web.app/** in desktop Chrome 139+. No credentials required.
 
 | # | Action | Expected result |
 |---|---|---|
